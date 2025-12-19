@@ -1,0 +1,111 @@
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* =========================
+   SECCIONES
+========================= */
+
+.navbar-left,
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* =========================
+   BOTONES
+========================= */
+
+.icon-button {
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  padding: 0.4rem 0.6rem;
+  font-size: 1rem;
+  cursor: pointer;
+  color: var(--text-main);
+  transition: background 0.2s ease;
+}
+
+.icon-button:hover {
+  background: var(--primary-soft);
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 700;
+  font-size: 1rem;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: var(--text-main);
+}
+
+.logo span {
+  font-size: 1.05rem;
+}
+
+/* =========================
+   HAMBURGER
+========================= */
+
+.hamburger {
+  display: inline-flex;
+}
+
+@media (min-width: 768px) {
+  .hamburger {
+    display: none;
+  }
+}
+
+/* =========================
+   MOBILE MENU
+========================= */
+
+.mobile-menu {
+  position: absolute;
+  top: 100%;
+  right: 1rem;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  box-shadow: var(--shadow);
+}
+
+.mobile-menu button {
+  background: none;
+  border: none;
+  padding: 0.5rem;
+  text-align: left;
+  font-size: 0.95rem;
+  cursor: pointer;
+  color: var(--text-main);
+}
+
+.mobile-menu button:hover {
+  color: var(--primary);
+}

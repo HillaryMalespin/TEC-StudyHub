@@ -1,0 +1,55 @@
+/* =========================
+   VARIABLES + RESET
+========================= */
+
+:root {
+  --bg: #f8fafc;
+  --bg-soft: #ffffff;
+
+  --text-main: #0f172a;
+  --text-muted: #475569;
+
+  --primary: #2563eb;
+  --primary-soft: #dbeafe;
+
+  --border: #e2e8f0;
+  --shadow: 0 10px 25px rgba(0,0,0,0.06);
+}
+
+[data-theme="dark"] {
+  --bg: #020617;
+  --bg-soft: #020617;
+
+  --text-main: #e5e7eb;
+  --text-muted: #94a3b8;
+
+  --primary: #3b82f6;
+  --primary-soft: rgba(59,130,246,0.15);
+
+  --border: #1e293b;
+  --shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
